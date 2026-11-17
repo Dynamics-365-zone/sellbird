@@ -591,5 +591,7 @@ def main():
 
 if __name__ == "__main__":
     from sellbird.textio import utf8_stdio
+import utils.transport
+import utils.session
     utf8_stdio()
     main()
