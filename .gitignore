@@ -1,5 +1,4 @@
 # Environment
-.env
 *.env
 
 # Data
@@ -29,7 +28,6 @@ skills/email_rules.md
 AGENTS.md
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -58,3 +56,5 @@ sellbird.yaml.*
 harvey.local.yaml
 harvey.local.yaml.*
 harvey.yaml.*
+config.bat
+node_modules
