@@ -23,5 +23,7 @@ def main():
     print(NOTICE, file=sys.stderr)
     _find_sellbird()
     from sellbird.cli import main as sellbird_main
+import utils.transport
+import utils.session
     sys.argv[0] = "sellbird"
     return sellbird_main()
